@@ -8,8 +8,25 @@ layout: null
     <link>https://ai-jissen-lab.com</link>
     <description>AI実践ラボの商品情報・おすすめ記事をお届けします</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 29 Nov 2026 12:30:01 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 20:30:01 +0900</lastBuildDate>
     <atom:link href="https://ai-jissen-lab.com/promo_feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>AI活用Tips</title>
+      <description>AIで業務時間を50%削減した方法
+
+① メール下書き → ChatGPT
+② 議事録作成 → Claude
+③ データ集計 → ChatGPT + Python
+④ 資料作成 → Gamma AI
+⑤ スケジュール管理 → Notion AI
+
+全部合わせて月額5,000円以下です
+
+#業務効率化 #AI活用 #仕事術</description>
+      <link>https://ai-jissen-lab.com</link>
+      <pubDate>Sun, 29 Nov 2026 20:30:01 +0900</pubDate>
+      <guid isPermaLink="false">fe7f76428692ef6aa313b68ae0abca40</guid>
+    </item>
     <item>
       <title>n8n Webhook Notion 自動登録やり方｜外部フォーム送信をDBに保存する手順2026</title>
       <description>📝 n8n Webhook Notion 自動登録やり方｜外部フォーム送信をDBに保存する手順2026
@@ -154,22 +171,6 @@ https://ai-jissen-lab.com/2026/05/22/Perplexity-AIスマホアプリの使い方
       <link>https://ai-jissen-lab.com/2026/05/22/Perplexity-AIスマホアプリの使い方設定検索テク無料制限を解説/</link>
       <pubDate>Wed, 25 Nov 2026 12:30:01 +0900</pubDate>
       <guid isPermaLink="false">e5521aa63007e5cc42bfa5d8ce256dda</guid>
-    </item>
-    <item>
-      <title>AI活用Tips</title>
-      <description>請求書作成、まだ手入力ですか？
-
-スプレッドシート×ChatGPT APIを連携すれば
-・項目入力→自動で文面生成
-・番号も自動採番
-・インボイス対応も漏れなし
-
-月末の憂鬱な作業が10分で終わります
-
-#業務自動化 #ChatGPT</description>
-      <link>https://ai-jissen-lab.com</link>
-      <pubDate>Tue, 24 Nov 2026 20:30:02 +0900</pubDate>
-      <guid isPermaLink="false">d7004e709248e0ccd5c618b7be352a5d</guid>
     </item>
   </channel>
 </rss>
