@@ -8,8 +8,22 @@ layout: null
     <link>https://ai-jissen-lab.com</link>
     <description>AI実践ラボの商品情報・おすすめ記事をお届けします</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 29 Nov 2026 20:30:01 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 12:30:01 +0900</lastBuildDate>
     <atom:link href="https://ai-jissen-lab.com/promo_feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>ChatGPT＆Claude AIプロンプト集50選</title>
+      <description>AIプロンプト集50選（¥980）
+
+仕事で使えるChatGPT＆Claudeのテンプレート集を販売中です
+全24ページ、8カテゴリ、すぐ使えます
+
+https://aijissenlab.gumroad.com/l/yjcdam
+
+#ChatGPT #Claude #AI活用術</description>
+      <link>https://aijissenlab.gumroad.com/l/yjcdam</link>
+      <pubDate>Mon, 30 Nov 2026 12:30:01 +0900</pubDate>
+      <guid isPermaLink="false">9771c61070a8d636c9b8d0813a75a3e1</guid>
+    </item>
     <item>
       <title>AI活用Tips</title>
       <description>AIで業務時間を50%削減した方法
@@ -158,19 +172,6 @@ OK:「BtoB SaaS・予算月10万・財務担当向けのマーケ施策を5つ�
       <link>https://ai-jissen-lab.com</link>
       <pubDate>Wed, 25 Nov 2026 20:30:02 +0900</pubDate>
       <guid isPermaLink="false">027aecc48fdc8ee989d2acd3bb09fc5f</guid>
-    </item>
-    <item>
-      <title>Perplexity AIスマホアプリの使い方｜設定・検索テク・無料制限を解説</title>
-      <description>📝 Perplexity AIスマホアプリの使い方｜設定・検索テク・無料制限を解説
-
-Perplexity AIアプリをiPhone・Androidで使う方法を解説。ダウンロードから初期設定、音声・画像検索テク、無料でできること・できないことの違
-
-https://ai-jissen-lab.com/2026/05/22/Perplexity-AIスマホアプリの使い方設定検索テク無料制限を解説/
-
-#AI</description>
-      <link>https://ai-jissen-lab.com/2026/05/22/Perplexity-AIスマホアプリの使い方設定検索テク無料制限を解説/</link>
-      <pubDate>Wed, 25 Nov 2026 12:30:01 +0900</pubDate>
-      <guid isPermaLink="false">e5521aa63007e5cc42bfa5d8ce256dda</guid>
     </item>
   </channel>
 </rss>
