@@ -8,8 +8,21 @@ layout: null
     <link>https://ai-jissen-lab.com</link>
     <description>AI実践ラボの商品情報・おすすめ記事をお届けします</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 30 Nov 2026 20:30:01 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 12:30:01 +0900</lastBuildDate>
     <atom:link href="https://ai-jissen-lab.com/promo_feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Perplexity AIでビジネスリサーチ｜競合調査レポートを30分で作る手順</title>
+      <description>📝 Perplexity AIでビジネスリサーチ｜競合調査レポートを30分で作る手順
+
+Perplexity AIのDeep Researchを使い、競合調査・市場調査レポートを30分で作る手順を解説。構造化プロンプト・Spaces活用・信頼性チェ
+
+https://ai-jissen-lab.com/2026/05/26/Perplexity-AIでビジネスリサーチ競合調査レポートを30分で作る手順/
+
+#AI</description>
+      <link>https://ai-jissen-lab.com/2026/05/26/Perplexity-AIでビジネスリサーチ競合調査レポートを30分で作る手順/</link>
+      <pubDate>Tue, 01 Dec 2026 12:30:01 +0900</pubDate>
+      <guid isPermaLink="false">db9b5512c33c1dc30194f5edf8bf78e5</guid>
+    </item>
     <item>
       <title>AI活用Tips</title>
       <description>【知らないと損】無料で使えるAIツール5選
@@ -153,24 +166,6 @@ AIは“壁打ち相手”として使うと化けます
       <link>https://ai-jissen-lab.com</link>
       <pubDate>Thu, 26 Nov 2026 20:30:02 +0900</pubDate>
       <guid isPermaLink="false">6d75a0ce01fa4d97980dbb0390b60f36</guid>
-    </item>
-    <item>
-      <title>AIブログ運営 月1万円達成ステップガイド</title>
-      <description>AIを使ってブログで月1万円稼ぎたい方へ
-
-ジャンル選定→記事作成→SEO→収益化まで全8ステップを完全解説
-
-✅ すぐ使えるAIプロンプト8種収録
-✅ WordPress設定チェックリスト付き
-✅ 収益モデル例も掲載
-
-¥980で始められます
-https://aijissenlab.gumroad.com/l/zxrhbg
-
-#ブログ #AI活用 #副業</description>
-      <link>https://aijissenlab.gumroad.com/l/zxrhbg</link>
-      <pubDate>Thu, 26 Nov 2026 12:30:01 +0900</pubDate>
-      <guid isPermaLink="false">8aac0c11d9c3ac7b6635359802ef8b8d</guid>
     </item>
   </channel>
 </rss>
