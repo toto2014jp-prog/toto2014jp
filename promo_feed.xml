@@ -8,8 +8,23 @@ layout: null
     <link>https://ai-jissen-lab.com</link>
     <description>AI実践ラボの商品情報・おすすめ記事をお届けします</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 01 Dec 2026 20:30:02 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 12:30:01 +0900</lastBuildDate>
     <atom:link href="https://ai-jissen-lab.com/promo_feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>AI副業スタートアップ完全チェックリスト</title>
+      <description>「副業したいけど何から始めれば…」
+
+AIを使った副業の始め方を7フェーズに分けて100項目超のチェックリストにまとめました
+
+法的確認からツール選びまで、上から順にチェックしていくだけでOK
+
+https://aijissenlab.gumroad.com/l/tokndw
+
+#AI副業 #会社員副業</description>
+      <link>https://aijissenlab.gumroad.com/l/tokndw</link>
+      <pubDate>Wed, 02 Dec 2026 12:30:01 +0900</pubDate>
+      <guid isPermaLink="false">9b3e52d3539c42b23fa5b41b527649df</guid>
+    </item>
     <item>
       <title>AI活用Tips</title>
       <description>「AIに仕事を奪われる」と心配してる人へ
@@ -149,18 +164,6 @@ https://aijissenlab.gumroad.com/l/irvscs
       <link>https://ai-jissen-lab.com</link>
       <pubDate>Fri, 27 Nov 2026 20:30:02 +0900</pubDate>
       <guid isPermaLink="false">a06b82089ded94bebbbb72016928d32b</guid>
-    </item>
-    <item>
-      <title>Claude API MCP設定やり方｜ローカル・外部サービス連携手順2026</title>
-      <description>🔍 Claude APIのMCP設定をOS別パス・stdio/Streamable HTTP 2方式で解説。コピペ動作サンプル付き。2026年最新仕様で動く手順だけを厳選。
-
-詳しくはこちら👇
-https://ai-jissen-lab.com/2026/06/24/Claude-API-MCP設定やり方ローカル外部サービス連携手順2026/
-
-#Claude</description>
-      <link>https://ai-jissen-lab.com/2026/06/24/Claude-API-MCP設定やり方ローカル外部サービス連携手順2026/</link>
-      <pubDate>Fri, 27 Nov 2026 12:30:01 +0900</pubDate>
-      <guid isPermaLink="false">6fc4cc3c2debdbfd6e3fd235a2f9de62</guid>
     </item>
   </channel>
 </rss>
