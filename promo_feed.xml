@@ -8,8 +8,21 @@ layout: null
     <link>https://ai-jissen-lab.com</link>
     <description>AI実践ラボの商品情報・おすすめ記事をお届けします</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 02 Dec 2026 20:30:01 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 12:30:01 +0900</lastBuildDate>
     <atom:link href="https://ai-jissen-lab.com/promo_feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Make×Notionデータベース連携やり方｜フォーム回答を自動追加する手順</title>
+      <description>📝 Make×Notionデータベース連携やり方｜フォーム回答を自動追加する手順
+
+MakeとNotionデータベースを連携してフォーム回答を自動追加する手順を解説。OAuth接続・インテグレーション共有・Webhookによるリアルタイム化など
+
+https://ai-jissen-lab.com/2026/05/29/MakeNotionデータベース連携やり方フォーム回答を自動追加する手順/
+
+#業務自動化</description>
+      <link>https://ai-jissen-lab.com/2026/05/29/MakeNotionデータベース連携やり方フォーム回答を自動追加する手順/</link>
+      <pubDate>Thu, 03 Dec 2026 12:30:01 +0900</pubDate>
+      <guid isPermaLink="false">854f9aba8a638b656a9b21388e3064c0</guid>
+    </item>
     <item>
       <title>AI活用Tips</title>
       <description>ChatGPTの「カスタム指示」使ってますか？
@@ -146,23 +159,6 @@ https://ai-jissen-lab.com/2026/06/09/n8n-Webhook-Notion-自動登録やり方外
       <link>https://ai-jissen-lab.com</link>
       <pubDate>Sat, 28 Nov 2026 20:30:01 +0900</pubDate>
       <guid isPermaLink="false">c87f5b2cc65db7645ecc27d3c4a5e6df</guid>
-    </item>
-    <item>
-      <title>ChatGPT業務自動化 実践テンプレート集</title>
-      <description>「ChatGPTは使えるけど、業務の自動化までは手が出せていない」
-
-そんな方へ。動くGASコード＋API設定手順＋プロンプトをワンセットで収録した実装特化型テンプレート集を公開しました
-
-✅ スプレッドシート連携
-✅ メール・議事録・請求書の自動化
-
-¥1,480
-https://aijissenlab.gumroad.com/l/irvscs
-
-#ChatGPT #業務効率化</description>
-      <link>https://aijissenlab.gumroad.com/l/irvscs</link>
-      <pubDate>Sat, 28 Nov 2026 12:30:01 +0900</pubDate>
-      <guid isPermaLink="false">4ce4c18d3a30085157aa6712e5b83c7f</guid>
     </item>
   </channel>
 </rss>
