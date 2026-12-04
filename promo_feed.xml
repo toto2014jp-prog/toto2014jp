@@ -8,8 +8,24 @@ layout: null
     <link>https://ai-jissen-lab.com</link>
     <description>AI実践ラボの商品情報・おすすめ記事をお届けします</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 03 Dec 2026 20:30:01 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 12:30:01 +0900</lastBuildDate>
     <atom:link href="https://ai-jissen-lab.com/promo_feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>AIブログ運営 月1万円達成ステップガイド</title>
+      <description>「ブログを始めたいけどネタがない…」
+
+AIを活用すれば記事のアイデア出しから執筆・SEOまで効率的にこなせます
+
+月1万円達成までのロードマップを1冊にまとめた完全ガイド
+初心者でも迷わず進められます
+
+https://aijissenlab.gumroad.com/l/zxrhbg
+
+#ブログ初心者 #AIライティング</description>
+      <link>https://aijissenlab.gumroad.com/l/zxrhbg</link>
+      <pubDate>Fri, 04 Dec 2026 12:30:01 +0900</pubDate>
+      <guid isPermaLink="false">f60f3873613853d7d0a26fb180d5e73d</guid>
+    </item>
     <item>
       <title>AI活用Tips</title>
       <description>2026年、AIで稼いでる人の共通点
@@ -146,19 +162,6 @@ https://aijissenlab.gumroad.com/l/yjcdam
       <link>https://ai-jissen-lab.com</link>
       <pubDate>Sun, 29 Nov 2026 20:30:01 +0900</pubDate>
       <guid isPermaLink="false">fe7f76428692ef6aa313b68ae0abca40</guid>
-    </item>
-    <item>
-      <title>n8n Webhook Notion 自動登録やり方｜外部フォーム送信をDBに保存する手順2026</title>
-      <description>📝 n8n Webhook Notion 自動登録やり方｜外部フォーム送信をDBに保存する手順2026
-
-n8n WebhookノードとNotionを連携し、外部フォームのデータをDBに自動登録する手順を解説。Test URL/本番URL切り替えやプロパティ名の落と
-
-https://ai-jissen-lab.com/2026/06/09/n8n-Webhook-Notion-自動登録やり方外部フォーム送信をDBに保存する手順2026/
-
-#AI活用</description>
-      <link>https://ai-jissen-lab.com/2026/06/09/n8n-Webhook-Notion-自動登録やり方外部フォーム送信をDBに保存する手順2026/</link>
-      <pubDate>Sun, 29 Nov 2026 12:30:01 +0900</pubDate>
-      <guid isPermaLink="false">1319736fe37a6ab2b071b35806b6b7fd</guid>
     </item>
   </channel>
 </rss>
