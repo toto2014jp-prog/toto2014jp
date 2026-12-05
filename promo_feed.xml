@@ -8,8 +8,25 @@ layout: null
     <link>https://ai-jissen-lab.com</link>
     <description>AI実践ラボの商品情報・おすすめ記事をお届けします</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 05 Dec 2026 12:30:01 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 20:30:01 +0900</lastBuildDate>
     <atom:link href="https://ai-jissen-lab.com/promo_feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>AI活用Tips</title>
+      <description>【保存版】議事録が5分で終わるプロンプト
+
+これをコピペするだけ👇
+
+「以下の会議メモを①決定事項②ToDo（担当者・期限）③未解決の論点 に整理して。箇条書きで簡潔に」
+
+あとは会議メモを貼るだけ。手書きの殴り書きでもOKです
+
+保存して次の会議で使ってみてください
+
+#ChatGPT #業務効率化</description>
+      <link>https://ai-jissen-lab.com</link>
+      <pubDate>Sat, 05 Dec 2026 20:30:01 +0900</pubDate>
+      <guid isPermaLink="false">21180b022e770d33b703c86e1f3a3d09</guid>
+    </item>
     <item>
       <title>n8n×Notionデータベース連携やり方｜タスク自動登録フローをノーコードで作る手順</title>
       <description>🔍 n8nとNotionデータベースを連携してタスクを自動登録する手順を解説。認証設定・プロパティマッピング・詰まりポイントまでノーコードで完結する設定方法を紹介。
@@ -141,23 +158,6 @@ https://ai-jissen-lab.com/2026/05/26/Perplexity-AIでビジネスリサーチ競
       <link>https://ai-jissen-lab.com/2026/05/26/Perplexity-AIでビジネスリサーチ競合調査レポートを30分で作る手順/</link>
       <pubDate>Tue, 01 Dec 2026 12:30:01 +0900</pubDate>
       <guid isPermaLink="false">db9b5512c33c1dc30194f5edf8bf78e5</guid>
-    </item>
-    <item>
-      <title>AI活用Tips</title>
-      <description>【知らないと損】無料で使えるAIツール5選
-
-1. ChatGPT（無料版でも十分）
-2. Claude（毎日無料で使える）
-3. Perplexity（AI検索）
-4. Canva AI（デザイン）
-5. DeepL（翻訳）
-
-全部0円で始められます
-
-#AI #無料ツール #おすすめ</description>
-      <link>https://ai-jissen-lab.com</link>
-      <pubDate>Mon, 30 Nov 2026 20:30:01 +0900</pubDate>
-      <guid isPermaLink="false">d1a368f1ceededac7f0b57848343cd9e</guid>
     </item>
   </channel>
 </rss>
