@@ -8,8 +8,20 @@ layout: null
     <link>https://ai-jissen-lab.com</link>
     <description>AI実践ラボの商品情報・おすすめ記事をお届けします</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 06 Dec 2026 20:30:01 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 12:30:01 +0900</lastBuildDate>
     <atom:link href="https://ai-jissen-lab.com/promo_feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>n8n Airtable連携やり方｜レコード自動追加・更新をノーコードで設定する手順2026</title>
+      <description>🔍 n8n×Airtable連携を2026年最新仕様（PAT認証・Upsert対応）で解説。レコード自動追加・重複排除・バッチ処理まで、コード不要でゼロから設定できる実務手順を紹介。
+
+詳しくはこちら👇
+https://ai-jissen-lab.com/2026/06/08/n8n-Airtable連携やり方レコード自動追加更新をノーコードで設定する手順2026/
+
+#業務自動化</description>
+      <link>https://ai-jissen-lab.com/2026/06/08/n8n-Airtable連携やり方レコード自動追加更新をノーコードで設定する手順2026/</link>
+      <pubDate>Mon, 07 Dec 2026 12:30:01 +0900</pubDate>
+      <guid isPermaLink="false">2f55bec0a93a5937ea679b0624db4bf4</guid>
+    </item>
     <item>
       <title>AI活用Tips</title>
       <description>【コピペOK】返信に困るメールへの神プロンプト
@@ -145,21 +157,6 @@ https://ai-jissen-lab.com/2026/05/29/MakeNotionデータベース連携やり方
       <link>https://ai-jissen-lab.com</link>
       <pubDate>Wed, 02 Dec 2026 20:30:01 +0900</pubDate>
       <guid isPermaLink="false">8260624e39765f9098068d0be416a55a</guid>
-    </item>
-    <item>
-      <title>AI副業スタートアップ完全チェックリスト</title>
-      <description>「副業したいけど何から始めれば…」
-
-AIを使った副業の始め方を7フェーズに分けて100項目超のチェックリストにまとめました
-
-法的確認からツール選びまで、上から順にチェックしていくだけでOK
-
-https://aijissenlab.gumroad.com/l/tokndw
-
-#AI副業 #会社員副業</description>
-      <link>https://aijissenlab.gumroad.com/l/tokndw</link>
-      <pubDate>Wed, 02 Dec 2026 12:30:01 +0900</pubDate>
-      <guid isPermaLink="false">9b3e52d3539c42b23fa5b41b527649df</guid>
     </item>
   </channel>
 </rss>
