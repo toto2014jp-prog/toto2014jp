@@ -8,8 +8,23 @@ layout: null
     <link>https://ai-jissen-lab.com</link>
     <description>AI実践ラボの商品情報・おすすめ記事をお届けします</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 07 Dec 2026 12:30:01 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 20:30:01 +0900</lastBuildDate>
     <atom:link href="https://ai-jissen-lab.com/promo_feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>AI活用Tips</title>
+      <description>ChatGPTに「もっと良い回答」を出させる魔法の一言
+
+👉「この回答を自己評価して、改善版を出して」
+
+たったこれだけ。AIが自分でダメ出しして書き直してくれます
+
+知ってるだけで差がつくテクニックです
+
+#ChatGPT活用 #プロンプト</description>
+      <link>https://ai-jissen-lab.com</link>
+      <pubDate>Mon, 07 Dec 2026 20:30:01 +0900</pubDate>
+      <guid isPermaLink="false">669e72459501830b3638500507556472</guid>
+    </item>
     <item>
       <title>n8n Airtable連携やり方｜レコード自動追加・更新をノーコードで設定する手順2026</title>
       <description>🔍 n8n×Airtable連携を2026年最新仕様（PAT認証・Upsert対応）で解説。レコード自動追加・重複排除・バッチ処理まで、コード不要でゼロから設定できる実務手順を紹介。
@@ -141,22 +156,6 @@ https://ai-jissen-lab.com/2026/05/29/MakeNotionデータベース連携やり方
       <link>https://ai-jissen-lab.com/2026/05/29/MakeNotionデータベース連携やり方フォーム回答を自動追加する手順/</link>
       <pubDate>Thu, 03 Dec 2026 12:30:01 +0900</pubDate>
       <guid isPermaLink="false">854f9aba8a638b656a9b21388e3064c0</guid>
-    </item>
-    <item>
-      <title>AI活用Tips</title>
-      <description>ChatGPTの「カスタム指示」使ってますか？
-
-設定するだけで毎回の回答精度が爆上がりします
-
-例:
-「私はWebマーケターです。回答は具体的な数字を含め、箇条書きで簡潔にお願いします」
-
-たった1分の設定で効果絶大💡
-
-#ChatGPT #AI活用術</description>
-      <link>https://ai-jissen-lab.com</link>
-      <pubDate>Wed, 02 Dec 2026 20:30:01 +0900</pubDate>
-      <guid isPermaLink="false">8260624e39765f9098068d0be416a55a</guid>
     </item>
   </channel>
 </rss>
