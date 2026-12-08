@@ -8,8 +8,26 @@ layout: null
     <link>https://ai-jissen-lab.com</link>
     <description>AI実践ラボの商品情報・おすすめ記事をお届けします</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 08 Dec 2026 12:30:01 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 20:30:01 +0900</lastBuildDate>
     <atom:link href="https://ai-jissen-lab.com/promo_feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>AI活用Tips</title>
+      <description>AIツール、結局どれ使えばいいの？という人へ
+
+用途別の正解👇
+・文章/要約 → Claude
+・検索/最新情報 → Perplexity
+・画像 → ChatGPT(DALL-E)
+・コード → Claude
+・資料作成 → Gamma
+
+全部無料枠あり。まず触るのが一番です
+
+#AI活用 #AIツール</description>
+      <link>https://ai-jissen-lab.com</link>
+      <pubDate>Tue, 08 Dec 2026 20:30:01 +0900</pubDate>
+      <guid isPermaLink="false">a3d32b417c5fe56e3f89c77ecd049b9d</guid>
+    </item>
     <item>
       <title>ChatGPT＆Claude AIプロンプト集50選</title>
       <description>ChatGPTで議事録作成が5分で終わる方法、知ってますか？
@@ -141,23 +159,6 @@ https://aijissenlab.gumroad.com/l/zxrhbg
       <link>https://aijissenlab.gumroad.com/l/zxrhbg</link>
       <pubDate>Fri, 04 Dec 2026 12:30:01 +0900</pubDate>
       <guid isPermaLink="false">f60f3873613853d7d0a26fb180d5e73d</guid>
-    </item>
-    <item>
-      <title>AI活用Tips</title>
-      <description>2026年、AIで稼いでる人の共通点
-
-① 毎日AIを触っている
-② 1つの分野に特化している
-③ アウトプットし続けている
-④ 失敗を恐れない
-⑤ 情報収集を怠らない
-
-センスじゃなく「習慣」の差です
-
-#AI副業 #副業 #マインドセット</description>
-      <link>https://ai-jissen-lab.com</link>
-      <pubDate>Thu, 03 Dec 2026 20:30:01 +0900</pubDate>
-      <guid isPermaLink="false">35ea4e1b4cdd9a39585c42f331a8f5a1</guid>
     </item>
   </channel>
 </rss>
