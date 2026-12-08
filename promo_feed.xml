@@ -8,8 +8,23 @@ layout: null
     <link>https://ai-jissen-lab.com</link>
     <description>AI実践ラボの商品情報・おすすめ記事をお届けします</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 07 Dec 2026 20:30:01 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 12:30:01 +0900</lastBuildDate>
     <atom:link href="https://ai-jissen-lab.com/promo_feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>ChatGPT＆Claude AIプロンプト集50選</title>
+      <description>ChatGPTで議事録作成が5分で終わる方法、知ってますか？
+
+このプロンプト1つでOK👇
+
+他にも企画書・メール・分析など50種のテンプレートを収録
+
+https://aijissenlab.gumroad.com/l/yjcdam
+
+#ChatGPT活用 #仕事術</description>
+      <link>https://aijissenlab.gumroad.com/l/yjcdam</link>
+      <pubDate>Tue, 08 Dec 2026 12:30:01 +0900</pubDate>
+      <guid isPermaLink="false">6fef085c1992c8917e71b419f29c4734</guid>
+    </item>
     <item>
       <title>AI活用Tips</title>
       <description>ChatGPTに「もっと良い回答」を出させる魔法の一言
@@ -143,19 +158,6 @@ https://aijissenlab.gumroad.com/l/zxrhbg
       <link>https://ai-jissen-lab.com</link>
       <pubDate>Thu, 03 Dec 2026 20:30:01 +0900</pubDate>
       <guid isPermaLink="false">35ea4e1b4cdd9a39585c42f331a8f5a1</guid>
-    </item>
-    <item>
-      <title>Make×Notionデータベース連携やり方｜フォーム回答を自動追加する手順</title>
-      <description>📝 Make×Notionデータベース連携やり方｜フォーム回答を自動追加する手順
-
-MakeとNotionデータベースを連携してフォーム回答を自動追加する手順を解説。OAuth接続・インテグレーション共有・Webhookによるリアルタイム化など
-
-https://ai-jissen-lab.com/2026/05/29/MakeNotionデータベース連携やり方フォーム回答を自動追加する手順/
-
-#業務自動化</description>
-      <link>https://ai-jissen-lab.com/2026/05/29/MakeNotionデータベース連携やり方フォーム回答を自動追加する手順/</link>
-      <pubDate>Thu, 03 Dec 2026 12:30:01 +0900</pubDate>
-      <guid isPermaLink="false">854f9aba8a638b656a9b21388e3064c0</guid>
     </item>
   </channel>
 </rss>
