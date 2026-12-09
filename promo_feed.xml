@@ -8,8 +8,20 @@ layout: null
     <link>https://ai-jissen-lab.com</link>
     <description>AI実践ラボの商品情報・おすすめ記事をお届けします</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 08 Dec 2026 20:30:01 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 12:30:01 +0900</lastBuildDate>
     <atom:link href="https://ai-jissen-lab.com/promo_feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>n8n HTTP Requestノード やり方｜外部API叩いてデータ取得・送信する手順2026</title>
+      <description>💡 n8n HTTP Requestノード やり方｜外部API叩いてデータ取得・送信する手順2026
+
+まだ読んでない方はぜひ👇
+https://ai-jissen-lab.com/2026/06/14/n8n-HTTP-Requestノード-やり方外部API叩いてデータ取得送信する手順2026/
+
+#AI活用</description>
+      <link>https://ai-jissen-lab.com/2026/06/14/n8n-HTTP-Requestノード-やり方外部API叩いてデータ取得送信する手順2026/</link>
+      <pubDate>Wed, 09 Dec 2026 12:30:01 +0900</pubDate>
+      <guid isPermaLink="false">c304ea7e3363212a339e3dcc84d775c0</guid>
+    </item>
     <item>
       <title>AI活用Tips</title>
       <description>AIツール、結局どれ使えばいいの？という人へ
@@ -143,22 +155,6 @@ ChatGPTに「このデータを○○形式に変換して」と頼むだけで�
       <link>https://ai-jissen-lab.com</link>
       <pubDate>Fri, 04 Dec 2026 20:30:01 +0900</pubDate>
       <guid isPermaLink="false">afc5b05e2acb038eb7b5a80f71583f98</guid>
-    </item>
-    <item>
-      <title>AIブログ運営 月1万円達成ステップガイド</title>
-      <description>「ブログを始めたいけどネタがない…」
-
-AIを活用すれば記事のアイデア出しから執筆・SEOまで効率的にこなせます
-
-月1万円達成までのロードマップを1冊にまとめた完全ガイド
-初心者でも迷わず進められます
-
-https://aijissenlab.gumroad.com/l/zxrhbg
-
-#ブログ初心者 #AIライティング</description>
-      <link>https://aijissenlab.gumroad.com/l/zxrhbg</link>
-      <pubDate>Fri, 04 Dec 2026 12:30:01 +0900</pubDate>
-      <guid isPermaLink="false">f60f3873613853d7d0a26fb180d5e73d</guid>
     </item>
   </channel>
 </rss>
