@@ -8,8 +8,27 @@ layout: null
     <link>https://ai-jissen-lab.com</link>
     <description>AI実践ラボの商品情報・おすすめ記事をお届けします</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 09 Dec 2026 12:30:01 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 20:30:02 +0900</lastBuildDate>
     <atom:link href="https://ai-jissen-lab.com/promo_feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>AI活用Tips</title>
+      <description>【知らないと損】ChatGPTの精度が上がる5つの型
+
+① 役割を与える
+② 前提条件を渡す
+③ 出力形式を指定
+④ 例を1つ見せる
+⑤ 段階的に聞く
+
+この5つを意識するだけで「使えないAI」が「優秀な部下」に変わります
+
+保存推奨📌
+
+#プロンプト #ChatGPT</description>
+      <link>https://ai-jissen-lab.com</link>
+      <pubDate>Wed, 09 Dec 2026 20:30:02 +0900</pubDate>
+      <guid isPermaLink="false">c3890e2a7254c0fb23646f999549df8e</guid>
+    </item>
     <item>
       <title>n8n HTTP Requestノード やり方｜外部API叩いてデータ取得・送信する手順2026</title>
       <description>💡 n8n HTTP Requestノード やり方｜外部API叩いてデータ取得・送信する手順2026
@@ -140,21 +159,6 @@ https://ai-jissen-lab.com/2026/05/29/n8nNotionデータベース連携やり方�
       <link>https://ai-jissen-lab.com/2026/05/29/n8nNotionデータベース連携やり方タスク自動登録フローをノーコードで作る手順/</link>
       <pubDate>Sat, 05 Dec 2026 12:30:01 +0900</pubDate>
       <guid isPermaLink="false">87b3e59da127c76db43d32412f1edaed</guid>
-    </item>
-    <item>
-      <title>AI活用Tips</title>
-      <description>Excelの作業、まだ手動でやってますか？
-
-ChatGPTに「このデータを○○形式に変換して」と頼むだけで、マクロを書いてくれます
-
-・VLOOKUP地獄から解放
-・ピボットテーブルも一瞬
-・グラフ作成まで自動
-
-#Excel #ChatGPT #業務効率化</description>
-      <link>https://ai-jissen-lab.com</link>
-      <pubDate>Fri, 04 Dec 2026 20:30:01 +0900</pubDate>
-      <guid isPermaLink="false">afc5b05e2acb038eb7b5a80f71583f98</guid>
     </item>
   </channel>
 </rss>
