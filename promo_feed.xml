@@ -8,8 +8,28 @@ layout: null
     <link>https://ai-jissen-lab.com</link>
     <description>AI実践ラボの商品情報・おすすめ記事をお届けします</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 09 Dec 2026 20:30:02 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 12:30:01 +0900</lastBuildDate>
     <atom:link href="https://ai-jissen-lab.com/promo_feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>AI副業スタートアップ完全チェックリスト</title>
+      <description>AI副業で月5万円を目指すなら
+
+まず必要なのは「正しい順番」です
+
+1️⃣ マインドセット
+2️⃣ スキル棚卸し
+3️⃣ ツール選定
+4️⃣ 商品設計
+5️⃣ 集客
+
+全100項目のチェックリストで迷わない👇
+https://aijissenlab.gumroad.com/l/tokndw
+
+#副業 #AI活用</description>
+      <link>https://aijissenlab.gumroad.com/l/tokndw</link>
+      <pubDate>Thu, 10 Dec 2026 12:30:01 +0900</pubDate>
+      <guid isPermaLink="false">9c03146a4272e41177b332797884227d</guid>
+    </item>
     <item>
       <title>AI活用Tips</title>
       <description>【知らないと損】ChatGPTの精度が上がる5つの型
@@ -147,18 +167,6 @@ https://aijissenlab.gumroad.com/l/irvscs
       <link>https://ai-jissen-lab.com</link>
       <pubDate>Sat, 05 Dec 2026 20:30:01 +0900</pubDate>
       <guid isPermaLink="false">21180b022e770d33b703c86e1f3a3d09</guid>
-    </item>
-    <item>
-      <title>n8n×Notionデータベース連携やり方｜タスク自動登録フローをノーコードで作る手順</title>
-      <description>🔍 n8nとNotionデータベースを連携してタスクを自動登録する手順を解説。認証設定・プロパティマッピング・詰まりポイントまでノーコードで完結する設定方法を紹介。
-
-詳しくはこちら👇
-https://ai-jissen-lab.com/2026/05/29/n8nNotionデータベース連携やり方タスク自動登録フローをノーコードで作る手順/
-
-#業務自動化</description>
-      <link>https://ai-jissen-lab.com/2026/05/29/n8nNotionデータベース連携やり方タスク自動登録フローをノーコードで作る手順/</link>
-      <pubDate>Sat, 05 Dec 2026 12:30:01 +0900</pubDate>
-      <guid isPermaLink="false">87b3e59da127c76db43d32412f1edaed</guid>
     </item>
   </channel>
 </rss>
