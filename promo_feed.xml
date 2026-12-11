@@ -8,8 +8,21 @@ layout: null
     <link>https://ai-jissen-lab.com</link>
     <description>AI実践ラボの商品情報・おすすめ記事をお届けします</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 10 Dec 2026 20:30:01 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 12:30:02 +0900</lastBuildDate>
     <atom:link href="https://ai-jissen-lab.com/promo_feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Zapier×ChatGPT連携のやり方｜ノーコードで業務通知・メール自動化を設定する手順</title>
+      <description>📝 Zapier×ChatGPT連携のやり方｜ノーコードで業務通知・メール自動化を設定する手順
+
+ZapierとChatGPT（OpenAI API）を連携してメール自動要約・Slack通知を設定する手順を解説。必要プラン・費用・コピペ用プロンプトテンプレ付
+
+https://ai-jissen-lab.com/2026/05/23/ZapierChatGPT連携のやり方ノーコードで業務通知メール自動化を設定する手順/
+
+#AI #ChatGPT #業務自動化</description>
+      <link>https://ai-jissen-lab.com/2026/05/23/ZapierChatGPT連携のやり方ノーコードで業務通知メール自動化を設定する手順/</link>
+      <pubDate>Fri, 11 Dec 2026 12:30:02 +0900</pubDate>
+      <guid isPermaLink="false">68ec1c8d359681092c59c990c774f54d</guid>
+    </item>
     <item>
       <title>AI活用Tips</title>
       <description>請求書作成、まだ手入力ですか？
@@ -152,20 +165,6 @@ https://ai-jissen-lab.com/2026/06/08/n8n-Airtable連携やり方レコード自�
       <link>https://ai-jissen-lab.com</link>
       <pubDate>Sun, 06 Dec 2026 20:30:01 +0900</pubDate>
       <guid isPermaLink="false">ff402a0457745c1473ba80278db18707</guid>
-    </item>
-    <item>
-      <title>ChatGPT業務自動化 実践テンプレート集</title>
-      <description>議事録・請求書・メール作成に毎日時間を奪われていませんか？
-
-ChatGPT APIとスプレッドシートを連携すれば、これ全部自動化できます
-
-コピペで動くGASコードと手順を全22ページにまとめました👇
-https://aijissenlab.gumroad.com/l/irvscs
-
-#業務自動化 #GAS</description>
-      <link>https://aijissenlab.gumroad.com/l/irvscs</link>
-      <pubDate>Sun, 06 Dec 2026 12:30:01 +0900</pubDate>
-      <guid isPermaLink="false">7d36f00066f50f57f92576da9e045cbb</guid>
     </item>
   </channel>
 </rss>
