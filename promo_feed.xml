@@ -8,8 +8,24 @@ layout: null
     <link>https://ai-jissen-lab.com</link>
     <description>AI実践ラボの商品情報・おすすめ記事をお届けします</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 11 Dec 2026 20:30:01 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 12:30:03 +0900</lastBuildDate>
     <atom:link href="https://ai-jissen-lab.com/promo_feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>AIブログ運営 月1万円達成ステップガイド</title>
+      <description>AIでブログ記事を書く時代
+
+でも「AIに丸投げ」だとGoogleに評価されません
+
+人間の経験×AIの効率＝最強のブログ運営
+
+そのやり方を8ステップで解説👇
+https://aijissenlab.gumroad.com/l/zxrhbg
+
+#ブログ運営 #SEO #AI活用</description>
+      <link>https://aijissenlab.gumroad.com/l/zxrhbg</link>
+      <pubDate>Sat, 12 Dec 2026 12:30:03 +0900</pubDate>
+      <guid isPermaLink="false">967c85a4c6d734d62d102898aebfd3c2</guid>
+    </item>
     <item>
       <title>AI活用Tips</title>
       <description>「AIに聞いても浅い答えしか返ってこない」
@@ -155,18 +171,6 @@ https://aijissenlab.gumroad.com/l/yjcdam
       <link>https://ai-jissen-lab.com</link>
       <pubDate>Mon, 07 Dec 2026 20:30:01 +0900</pubDate>
       <guid isPermaLink="false">669e72459501830b3638500507556472</guid>
-    </item>
-    <item>
-      <title>n8n Airtable連携やり方｜レコード自動追加・更新をノーコードで設定する手順2026</title>
-      <description>🔍 n8n×Airtable連携を2026年最新仕様（PAT認証・Upsert対応）で解説。レコード自動追加・重複排除・バッチ処理まで、コード不要でゼロから設定できる実務手順を紹介。
-
-詳しくはこちら👇
-https://ai-jissen-lab.com/2026/06/08/n8n-Airtable連携やり方レコード自動追加更新をノーコードで設定する手順2026/
-
-#業務自動化</description>
-      <link>https://ai-jissen-lab.com/2026/06/08/n8n-Airtable連携やり方レコード自動追加更新をノーコードで設定する手順2026/</link>
-      <pubDate>Mon, 07 Dec 2026 12:30:01 +0900</pubDate>
-      <guid isPermaLink="false">2f55bec0a93a5937ea679b0624db4bf4</guid>
     </item>
   </channel>
 </rss>
