@@ -8,8 +8,20 @@ layout: null
     <link>https://ai-jissen-lab.com</link>
     <description>AI実践ラボの商品情報・おすすめ記事をお届けします</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 14 Dec 2026 20:30:02 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 12:30:02 +0900</lastBuildDate>
     <atom:link href="https://ai-jissen-lab.com/promo_feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Claude API料金を最大90%削減する方法｜トークン節約・モデル選択・キャッシュ設定</title>
+      <description>🔍 Claude APIのコストをトークン管理・モデルルーティング・Prompt Cachingで最適化する具体的な手順を解説。月間料金を60〜85%削減した実践Tips付き。
+
+詳しくはこちら👇
+https://ai-jissen-lab.com/2026/05/25/Claude-API料金を最大90削減する方法トークン節約モデル選択キャッシュ設定/
+
+#AIツール比較 #Claude</description>
+      <link>https://ai-jissen-lab.com/2026/05/25/Claude-API料金を最大90削減する方法トークン節約モデル選択キャッシュ設定/</link>
+      <pubDate>Tue, 15 Dec 2026 12:30:02 +0900</pubDate>
+      <guid isPermaLink="false">7de6bcf0d7a287ef705c08ecd3fe604f</guid>
+    </item>
     <item>
       <title>AI活用Tips</title>
       <description>Claude 4が発表されましたが、ChatGPTとどう使い分けてますか？
@@ -156,26 +168,6 @@ https://ai-jissen-lab.com/2026/05/23/ZapierChatGPT連携のやり方ノーコー
       <link>https://ai-jissen-lab.com</link>
       <pubDate>Thu, 10 Dec 2026 20:30:01 +0900</pubDate>
       <guid isPermaLink="false">63cb6782abd90ede70ccc7a525feb5e7</guid>
-    </item>
-    <item>
-      <title>AI副業スタートアップ完全チェックリスト</title>
-      <description>AI副業で月5万円を目指すなら
-
-まず必要なのは「正しい順番」です
-
-1️⃣ マインドセット
-2️⃣ スキル棚卸し
-3️⃣ ツール選定
-4️⃣ 商品設計
-5️⃣ 集客
-
-全100項目のチェックリストで迷わない👇
-https://aijissenlab.gumroad.com/l/tokndw
-
-#副業 #AI活用</description>
-      <link>https://aijissenlab.gumroad.com/l/tokndw</link>
-      <pubDate>Thu, 10 Dec 2026 12:30:01 +0900</pubDate>
-      <guid isPermaLink="false">9c03146a4272e41177b332797884227d</guid>
     </item>
   </channel>
 </rss>
