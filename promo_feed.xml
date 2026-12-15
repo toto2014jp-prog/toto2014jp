@@ -8,8 +8,25 @@ layout: null
     <link>https://ai-jissen-lab.com</link>
     <description>AI実践ラボの商品情報・おすすめ記事をお届けします</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 15 Dec 2026 12:30:02 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 20:30:02 +0900</lastBuildDate>
     <atom:link href="https://ai-jissen-lab.com/promo_feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>AI活用Tips</title>
+      <description>AIで業務時間を50%削減した方法
+
+① メール下書き → ChatGPT
+② 議事録作成 → Claude
+③ データ集計 → ChatGPT + Python
+④ 資料作成 → Gamma AI
+⑤ スケジュール管理 → Notion AI
+
+全部合わせて月額5,000円以下です
+
+#業務効率化 #AI活用 #仕事術</description>
+      <link>https://ai-jissen-lab.com</link>
+      <pubDate>Tue, 15 Dec 2026 20:30:02 +0900</pubDate>
+      <guid isPermaLink="false">e659ad8230f3928f94bd10f2e0fe6e0d</guid>
+    </item>
     <item>
       <title>Claude API料金を最大90%削減する方法｜トークン節約・モデル選択・キャッシュ設定</title>
       <description>🔍 Claude APIのコストをトークン管理・モデルルーティング・Prompt Cachingで最適化する具体的な手順を解説。月間料金を60〜85%削減した実践Tips付き。
@@ -152,22 +169,6 @@ https://ai-jissen-lab.com/2026/05/23/ZapierChatGPT連携のやり方ノーコー
       <link>https://ai-jissen-lab.com/2026/05/23/ZapierChatGPT連携のやり方ノーコードで業務通知メール自動化を設定する手順/</link>
       <pubDate>Fri, 11 Dec 2026 12:30:02 +0900</pubDate>
       <guid isPermaLink="false">68ec1c8d359681092c59c990c774f54d</guid>
-    </item>
-    <item>
-      <title>AI活用Tips</title>
-      <description>請求書作成、まだ手入力ですか？
-
-スプレッドシート×ChatGPT APIを連携すれば
-・項目入力→自動で文面生成
-・番号も自動採番
-・インボイス対応も漏れなし
-
-月末の憂鬱な作業が10分で終わります
-
-#業務自動化 #ChatGPT</description>
-      <link>https://ai-jissen-lab.com</link>
-      <pubDate>Thu, 10 Dec 2026 20:30:01 +0900</pubDate>
-      <guid isPermaLink="false">63cb6782abd90ede70ccc7a525feb5e7</guid>
     </item>
   </channel>
 </rss>
