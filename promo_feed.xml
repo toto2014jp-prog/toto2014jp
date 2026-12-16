@@ -8,8 +8,24 @@ layout: null
     <link>https://ai-jissen-lab.com</link>
     <description>AI実践ラボの商品情報・おすすめ記事をお届けします</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 15 Dec 2026 20:30:02 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 12:30:02 +0900</lastBuildDate>
     <atom:link href="https://ai-jissen-lab.com/promo_feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>ChatGPT＆Claude AIプロンプト集50選</title>
+      <description>「プロンプトの書き方がわからない」
+→ それ、テンプレートで解決します
+
+📋 50のプロンプトをコピペするだけ
+📋 ChatGPT / Claude / Gemini全対応
+📋 ¥980で即ダウンロード
+
+https://aijissenlab.gumroad.com/l/yjcdam
+
+#AI初心者 #プロンプト</description>
+      <link>https://aijissenlab.gumroad.com/l/yjcdam</link>
+      <pubDate>Wed, 16 Dec 2026 12:30:02 +0900</pubDate>
+      <guid isPermaLink="false">247331d2d56b3b8aa2679cf467a7abd9</guid>
+    </item>
     <item>
       <title>AI活用Tips</title>
       <description>AIで業務時間を50%削減した方法
@@ -156,19 +172,6 @@ OK:「BtoB SaaS・予算月10万・財務担当向けのマーケ施策を5つ�
       <link>https://ai-jissen-lab.com</link>
       <pubDate>Fri, 11 Dec 2026 20:30:01 +0900</pubDate>
       <guid isPermaLink="false">252299111f957574513a6c8b8ebcd745</guid>
-    </item>
-    <item>
-      <title>Zapier×ChatGPT連携のやり方｜ノーコードで業務通知・メール自動化を設定する手順</title>
-      <description>📝 Zapier×ChatGPT連携のやり方｜ノーコードで業務通知・メール自動化を設定する手順
-
-ZapierとChatGPT（OpenAI API）を連携してメール自動要約・Slack通知を設定する手順を解説。必要プラン・費用・コピペ用プロンプトテンプレ付
-
-https://ai-jissen-lab.com/2026/05/23/ZapierChatGPT連携のやり方ノーコードで業務通知メール自動化を設定する手順/
-
-#AI #ChatGPT #業務自動化</description>
-      <link>https://ai-jissen-lab.com/2026/05/23/ZapierChatGPT連携のやり方ノーコードで業務通知メール自動化を設定する手順/</link>
-      <pubDate>Fri, 11 Dec 2026 12:30:02 +0900</pubDate>
-      <guid isPermaLink="false">68ec1c8d359681092c59c990c774f54d</guid>
     </item>
   </channel>
 </rss>
