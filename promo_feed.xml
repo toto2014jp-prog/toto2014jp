@@ -8,8 +8,23 @@ layout: null
     <link>https://ai-jissen-lab.com</link>
     <description>AI実践ラボの商品情報・おすすめ記事をお届けします</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 17 Dec 2026 20:30:02 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 12:30:02 +0900</lastBuildDate>
     <atom:link href="https://ai-jissen-lab.com/promo_feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>AI副業スタートアップ完全チェックリスト</title>
+      <description>「会社にバレずにAI副業を始めたい」
+
+法的確認・確定申告の注意点もカバーした副業チェックリスト
+
+上から順にチェックするだけで安心してスタートできます
+
+https://aijissenlab.gumroad.com/l/tokndw
+
+#会社員副業 #AI副業</description>
+      <link>https://aijissenlab.gumroad.com/l/tokndw</link>
+      <pubDate>Fri, 18 Dec 2026 12:30:02 +0900</pubDate>
+      <guid isPermaLink="false">8596a99963da9e0e25a50668eff82da3</guid>
+    </item>
     <item>
       <title>AI活用Tips</title>
       <description>「AIに仕事を奪われる」と心配してる人へ
@@ -150,18 +165,6 @@ https://aijissenlab.gumroad.com/l/irvscs
       <link>https://ai-jissen-lab.com</link>
       <pubDate>Sun, 13 Dec 2026 20:30:02 +0900</pubDate>
       <guid isPermaLink="false">94bd84442e280d4698c312b5230cce03</guid>
-    </item>
-    <item>
-      <title>Cursor AI 初心者の始め方｜未経験でも使えるコード補完・自動修正入門</title>
-      <description>💡 Cursor AI 初心者の始め方｜未経験でも使えるコード補完・自動修正入門
-
-まだ読んでない方はぜひ👇
-https://ai-jissen-lab.com/2026/05/23/Cursor-AI-初心者の始め方未経験でも使えるコード補完自動修正入門/
-
-#AI #Claude</description>
-      <link>https://ai-jissen-lab.com/2026/05/23/Cursor-AI-初心者の始め方未経験でも使えるコード補完自動修正入門/</link>
-      <pubDate>Sun, 13 Dec 2026 12:30:02 +0900</pubDate>
-      <guid isPermaLink="false">ac012cb716d8d1ba5682764309e6da2e</guid>
     </item>
   </channel>
 </rss>
