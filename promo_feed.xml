@@ -8,8 +8,25 @@ layout: null
     <link>https://ai-jissen-lab.com</link>
     <description>AI実践ラボの商品情報・おすすめ記事をお届けします</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 19 Dec 2026 12:30:02 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 20:30:02 +0900</lastBuildDate>
     <atom:link href="https://ai-jissen-lab.com/promo_feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>AI活用Tips</title>
+      <description>2026年、AIで稼いでる人の共通点
+
+① 毎日AIを触っている
+② 1つの分野に特化している
+③ アウトプットし続けている
+④ 失敗を恐れない
+⑤ 情報収集を怠らない
+
+センスじゃなく「習慣」の差です
+
+#AI副業 #副業 #マインドセット</description>
+      <link>https://ai-jissen-lab.com</link>
+      <pubDate>Sat, 19 Dec 2026 20:30:02 +0900</pubDate>
+      <guid isPermaLink="false">d8c119dc443caade46870f7dab50647e</guid>
+    </item>
     <item>
       <title>Cursor Rules設定やり方｜プロジェクト固定でAI出力のブレをなくす手順</title>
       <description>💡 Cursor Rules設定やり方｜プロジェクト固定でAI出力のブレをなくす手順
@@ -141,23 +158,6 @@ https://ai-jissen-lab.com/2026/05/25/Claude-API料金を最大90削減する方�
       <link>https://ai-jissen-lab.com/2026/05/25/Claude-API料金を最大90削減する方法トークン節約モデル選択キャッシュ設定/</link>
       <pubDate>Tue, 15 Dec 2026 12:30:02 +0900</pubDate>
       <guid isPermaLink="false">7de6bcf0d7a287ef705c08ecd3fe604f</guid>
-    </item>
-    <item>
-      <title>AI活用Tips</title>
-      <description>Claude 4が発表されましたが、ChatGPTとどう使い分けてますか？
-
-私の使い分け👇
-・長文の要約・分析 → Claude
-・アイデア出し・雑談 → ChatGPT
-・画像生成 → ChatGPT
-・コーディング → Claude
-
-皆さんはどう使い分けてますか？
-
-#AI #ChatGPT #Claude</description>
-      <link>https://ai-jissen-lab.com</link>
-      <pubDate>Mon, 14 Dec 2026 20:30:02 +0900</pubDate>
-      <guid isPermaLink="false">2bebd6293bc1ce5a6cab8d31be10b81b</guid>
     </item>
   </channel>
 </rss>
