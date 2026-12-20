@@ -8,8 +8,26 @@ layout: null
     <link>https://ai-jissen-lab.com</link>
     <description>AI実践ラボの商品情報・おすすめ記事をお届けします</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 19 Dec 2026 20:30:02 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 12:30:02 +0900</lastBuildDate>
     <atom:link href="https://ai-jissen-lab.com/promo_feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>AIブログ運営 月1万円達成ステップガイド</title>
+      <description>ブログ初心者がAIを使って月1万円稼ぐまでのロードマップ
+
+① ジャンル選定
+② WordPress初期設定
+③ AI記事作成
+④ SEO対策
+⑤ 収益化設定
+
+全部まとめた1冊です📖
+https://aijissenlab.gumroad.com/l/zxrhbg
+
+#ブログ初心者 #副業</description>
+      <link>https://aijissenlab.gumroad.com/l/zxrhbg</link>
+      <pubDate>Sun, 20 Dec 2026 12:30:02 +0900</pubDate>
+      <guid isPermaLink="false">8b140510e799fcd823da3395826e9fbb</guid>
+    </item>
     <item>
       <title>AI活用Tips</title>
       <description>2026年、AIで稼いでる人の共通点
@@ -146,18 +164,6 @@ https://aijissenlab.gumroad.com/l/yjcdam
       <link>https://ai-jissen-lab.com</link>
       <pubDate>Tue, 15 Dec 2026 20:30:02 +0900</pubDate>
       <guid isPermaLink="false">e659ad8230f3928f94bd10f2e0fe6e0d</guid>
-    </item>
-    <item>
-      <title>Claude API料金を最大90%削減する方法｜トークン節約・モデル選択・キャッシュ設定</title>
-      <description>🔍 Claude APIのコストをトークン管理・モデルルーティング・Prompt Cachingで最適化する具体的な手順を解説。月間料金を60〜85%削減した実践Tips付き。
-
-詳しくはこちら👇
-https://ai-jissen-lab.com/2026/05/25/Claude-API料金を最大90削減する方法トークン節約モデル選択キャッシュ設定/
-
-#AIツール比較 #Claude</description>
-      <link>https://ai-jissen-lab.com/2026/05/25/Claude-API料金を最大90削減する方法トークン節約モデル選択キャッシュ設定/</link>
-      <pubDate>Tue, 15 Dec 2026 12:30:02 +0900</pubDate>
-      <guid isPermaLink="false">7de6bcf0d7a287ef705c08ecd3fe604f</guid>
     </item>
   </channel>
 </rss>
