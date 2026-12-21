@@ -8,8 +8,20 @@ layout: null
     <link>https://ai-jissen-lab.com</link>
     <description>AI実践ラボの商品情報・おすすめ記事をお届けします</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 20 Dec 2026 20:30:02 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 12:30:02 +0900</lastBuildDate>
     <atom:link href="https://ai-jissen-lab.com/promo_feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>ChatGPT PythonコードをコピペOK！初心者向けプロンプト集と頼み方のコツ</title>
+      <description>💡 ChatGPT PythonコードをコピペOK！初心者向けプロンプト集と頼み方のコツ
+
+まだ読んでない方はぜひ👇
+https://ai-jissen-lab.com/2026/05/22/ChatGPT-PythonコードをコピペOK初心者向けプロンプト集と頼み方のコツ/
+
+#ChatGPT</description>
+      <link>https://ai-jissen-lab.com/2026/05/22/ChatGPT-PythonコードをコピペOK初心者向けプロンプト集と頼み方のコツ/</link>
+      <pubDate>Mon, 21 Dec 2026 12:30:02 +0900</pubDate>
+      <guid isPermaLink="false">8f045cec8c08408497de8aa59b3c8bf1</guid>
+    </item>
     <item>
       <title>AI活用Tips</title>
       <description>Excelの作業、まだ手動でやってますか？
@@ -146,22 +158,6 @@ https://ai-jissen-lab.com/2026/06/04/n8n-Gmail-自動返信添付ファイル条
       <link>https://ai-jissen-lab.com</link>
       <pubDate>Wed, 16 Dec 2026 20:30:02 +0900</pubDate>
       <guid isPermaLink="false">8de6672d27716746aeb2ffd948da7362</guid>
-    </item>
-    <item>
-      <title>ChatGPT＆Claude AIプロンプト集50選</title>
-      <description>「プロンプトの書き方がわからない」
-→ それ、テンプレートで解決します
-
-📋 50のプロンプトをコピペするだけ
-📋 ChatGPT / Claude / Gemini全対応
-📋 ¥980で即ダウンロード
-
-https://aijissenlab.gumroad.com/l/yjcdam
-
-#AI初心者 #プロンプト</description>
-      <link>https://aijissenlab.gumroad.com/l/yjcdam</link>
-      <pubDate>Wed, 16 Dec 2026 12:30:02 +0900</pubDate>
-      <guid isPermaLink="false">247331d2d56b3b8aa2679cf467a7abd9</guid>
     </item>
   </channel>
 </rss>
