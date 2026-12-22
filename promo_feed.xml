@@ -8,8 +8,22 @@ layout: null
     <link>https://ai-jissen-lab.com</link>
     <description>AI実践ラボの商品情報・おすすめ記事をお届けします</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 21 Dec 2026 20:30:02 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 12:30:02 +0900</lastBuildDate>
     <atom:link href="https://ai-jissen-lab.com/promo_feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>ChatGPT業務自動化 実践テンプレート集</title>
+      <description>ChatGPT APIをスプレッドシートから呼ぶ方法、知ってますか？
+
+=GPT(プロンプト) というカスタム関数を作れば、商品説明の一括生成も翻訳も一瞬です
+
+そのGASコード全文を教材に収録しました👇
+https://aijissenlab.gumroad.com/l/irvscs
+
+#GoogleAppsScript #ChatGPT</description>
+      <link>https://aijissenlab.gumroad.com/l/irvscs</link>
+      <pubDate>Tue, 22 Dec 2026 12:30:02 +0900</pubDate>
+      <guid isPermaLink="false">1cc22d27b687ff1f435efbeec27eb5d4</guid>
+    </item>
     <item>
       <title>AI活用Tips</title>
       <description>【保存版】議事録が5分で終わるプロンプト
@@ -146,18 +160,6 @@ AIも同じ。使いこなす人が勝ちます
       <link>https://ai-jissen-lab.com</link>
       <pubDate>Thu, 17 Dec 2026 20:30:02 +0900</pubDate>
       <guid isPermaLink="false">bad2ce714ac6c4d226f6f720267ec6de</guid>
-    </item>
-    <item>
-      <title>n8n Gmail 自動返信｜添付ファイル条件分岐で送信内容を変える手順2026</title>
-      <description>🔍 n8nでGmail自動返信を設定する手順を解説。添付ファイルの有無・MIMEタイプ・送信元ドメインで返信内容を条件分岐させる実務向け設定をコピペ可能なExpression付きで紹介
-
-詳しくはこちら👇
-https://ai-jissen-lab.com/2026/06/04/n8n-Gmail-自動返信添付ファイル条件分岐で送信内容を変える手順2026/
-
-#AI活用</description>
-      <link>https://ai-jissen-lab.com/2026/06/04/n8n-Gmail-自動返信添付ファイル条件分岐で送信内容を変える手順2026/</link>
-      <pubDate>Thu, 17 Dec 2026 12:30:02 +0900</pubDate>
-      <guid isPermaLink="false">7ec55ec8b422a137edc9db1443f80277</guid>
     </item>
   </channel>
 </rss>
