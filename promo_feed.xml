@@ -8,8 +8,23 @@ layout: null
     <link>https://ai-jissen-lab.com</link>
     <description>AI実践ラボの商品情報・おすすめ記事をお届けします</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 23 Dec 2026 12:30:02 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 20:30:02 +0900</lastBuildDate>
     <atom:link href="https://ai-jissen-lab.com/promo_feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>AI活用Tips</title>
+      <description>ChatGPTに「もっと良い回答」を出させる魔法の一言
+
+👉「この回答を自己評価して、改善版を出して」
+
+たったこれだけ。AIが自分でダメ出しして書き直してくれます
+
+知ってるだけで差がつくテクニックです
+
+#ChatGPT活用 #プロンプト</description>
+      <link>https://ai-jissen-lab.com</link>
+      <pubDate>Wed, 23 Dec 2026 20:30:02 +0900</pubDate>
+      <guid isPermaLink="false">9cc82628b534492ec9ec3a7e3b706016</guid>
+    </item>
     <item>
       <title>Perplexity AIでビジネスリサーチ｜競合調査レポートを30分で作る手順</title>
       <description>💡 Perplexity AIでビジネスリサーチ｜競合調査レポートを30分で作る手順
@@ -142,22 +157,6 @@ https://ai-jissen-lab.com/2026/06/02/Cursor-Rules設定やり方プロジェク�
       <link>https://ai-jissen-lab.com/2026/06/02/Cursor-Rules設定やり方プロジェクト固定でAI出力のブレをなくす手順/</link>
       <pubDate>Sat, 19 Dec 2026 12:30:02 +0900</pubDate>
       <guid isPermaLink="false">9a338dfa0f6b5c1399d1413b6f6b683b</guid>
-    </item>
-    <item>
-      <title>AI活用Tips</title>
-      <description>ChatGPTの「カスタム指示」使ってますか？
-
-設定するだけで毎回の回答精度が爆上がりします
-
-例:
-「私はWebマーケターです。回答は具体的な数字を含め、箇条書きで簡潔にお願いします」
-
-たった1分の設定で効果絶大💡
-
-#ChatGPT #AI活用術</description>
-      <link>https://ai-jissen-lab.com</link>
-      <pubDate>Fri, 18 Dec 2026 20:30:02 +0900</pubDate>
-      <guid isPermaLink="false">925a58bf3b1cff3be631e6f1e33473f7</guid>
     </item>
   </channel>
 </rss>
