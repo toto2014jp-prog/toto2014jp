@@ -8,8 +8,26 @@ layout: null
     <link>https://ai-jissen-lab.com</link>
     <description>AI実践ラボの商品情報・おすすめ記事をお届けします</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 23 Dec 2026 20:30:02 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 12:30:02 +0900</lastBuildDate>
     <atom:link href="https://ai-jissen-lab.com/promo_feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>ChatGPT＆Claude AIプロンプト集50選</title>
+      <description>💡 ChatGPTを使っていて「もっと良い回答がほしい」と思ったことありませんか？
+
+プロが使う50のプロンプトテンプレートを公開中
+
+✅ 8カテゴリ完全網羅
+✅ コピペで即使用OK
+✅ ChatGPT / Claude / Gemini対応
+
+¥980で仕事が10倍速く
+https://aijissenlab.gumroad.com/l/yjcdam
+
+#AI活用 #ChatGPT #プロンプト</description>
+      <link>https://aijissenlab.gumroad.com/l/yjcdam</link>
+      <pubDate>Thu, 24 Dec 2026 12:30:02 +0900</pubDate>
+      <guid isPermaLink="false">2b55f91f9a106ee6fb69b6cf486b9636</guid>
+    </item>
     <item>
       <title>AI活用Tips</title>
       <description>ChatGPTに「もっと良い回答」を出させる魔法の一言
@@ -145,18 +163,6 @@ https://aijissenlab.gumroad.com/l/zxrhbg
       <link>https://ai-jissen-lab.com</link>
       <pubDate>Sat, 19 Dec 2026 20:30:02 +0900</pubDate>
       <guid isPermaLink="false">d8c119dc443caade46870f7dab50647e</guid>
-    </item>
-    <item>
-      <title>Cursor Rules設定やり方｜プロジェクト固定でAI出力のブレをなくす手順</title>
-      <description>💡 Cursor Rules設定やり方｜プロジェクト固定でAI出力のブレをなくす手順
-
-まだ読んでない方はぜひ👇
-https://ai-jissen-lab.com/2026/06/02/Cursor-Rules設定やり方プロジェクト固定でAI出力のブレをなくす手順/
-
-#AI</description>
-      <link>https://ai-jissen-lab.com/2026/06/02/Cursor-Rules設定やり方プロジェクト固定でAI出力のブレをなくす手順/</link>
-      <pubDate>Sat, 19 Dec 2026 12:30:02 +0900</pubDate>
-      <guid isPermaLink="false">9a338dfa0f6b5c1399d1413b6f6b683b</guid>
     </item>
   </channel>
 </rss>
