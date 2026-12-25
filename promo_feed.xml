@@ -8,8 +8,21 @@ layout: null
     <link>https://ai-jissen-lab.com</link>
     <description>AI実践ラボの商品情報・おすすめ記事をお届けします</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 24 Dec 2026 20:30:02 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 12:30:02 +0900</lastBuildDate>
     <atom:link href="https://ai-jissen-lab.com/promo_feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>n8n Slack ボタン承認ワークフロー｜インタラクティブ返信で処理を分岐させる手順2026</title>
+      <description>📝 n8n Slack ボタン承認ワークフロー｜インタラクティブ返信で処理を分岐させる手順2026
+
+n8nでSlackボタン押下を起点に承認・却下を分岐する方法を解説。WaitノードのResume URL活用、WebhookでPayload受信、Switch分
+
+https://ai-jissen-lab.com/2026/06/12/n8n-Slack-ボタン承認ワークフローインタラクティブ返信で処理を分岐させる手順2026/
+
+#AI活用</description>
+      <link>https://ai-jissen-lab.com/2026/06/12/n8n-Slack-ボタン承認ワークフローインタラクティブ返信で処理を分岐させる手順2026/</link>
+      <pubDate>Fri, 25 Dec 2026 12:30:02 +0900</pubDate>
+      <guid isPermaLink="false">7c1c66aa85c4ab19dc75df134eb8f01e</guid>
+    </item>
     <item>
       <title>AI活用Tips</title>
       <description>AIツール、結局どれ使えばいいの？という人へ
@@ -146,24 +159,6 @@ ChatGPTに「このデータを○○形式に変換して」と頼むだけで�
       <link>https://ai-jissen-lab.com</link>
       <pubDate>Sun, 20 Dec 2026 20:30:02 +0900</pubDate>
       <guid isPermaLink="false">9445f88091382327fe12cc6854e0853b</guid>
-    </item>
-    <item>
-      <title>AIブログ運営 月1万円達成ステップガイド</title>
-      <description>ブログ初心者がAIを使って月1万円稼ぐまでのロードマップ
-
-① ジャンル選定
-② WordPress初期設定
-③ AI記事作成
-④ SEO対策
-⑤ 収益化設定
-
-全部まとめた1冊です📖
-https://aijissenlab.gumroad.com/l/zxrhbg
-
-#ブログ初心者 #副業</description>
-      <link>https://aijissenlab.gumroad.com/l/zxrhbg</link>
-      <pubDate>Sun, 20 Dec 2026 12:30:02 +0900</pubDate>
-      <guid isPermaLink="false">8b140510e799fcd823da3395826e9fbb</guid>
     </item>
   </channel>
 </rss>
