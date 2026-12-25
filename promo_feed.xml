@@ -8,8 +8,27 @@ layout: null
     <link>https://ai-jissen-lab.com</link>
     <description>AI実践ラボの商品情報・おすすめ記事をお届けします</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 25 Dec 2026 12:30:02 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 20:30:02 +0900</lastBuildDate>
     <atom:link href="https://ai-jissen-lab.com/promo_feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>AI活用Tips</title>
+      <description>【知らないと損】ChatGPTの精度が上がる5つの型
+
+① 役割を与える
+② 前提条件を渡す
+③ 出力形式を指定
+④ 例を1つ見せる
+⑤ 段階的に聞く
+
+この5つを意識するだけで「使えないAI」が「優秀な部下」に変わります
+
+保存推奨📌
+
+#プロンプト #ChatGPT</description>
+      <link>https://ai-jissen-lab.com</link>
+      <pubDate>Fri, 25 Dec 2026 20:30:02 +0900</pubDate>
+      <guid isPermaLink="false">4ca399df51fc0425f6f3eebaebebf74f</guid>
+    </item>
     <item>
       <title>n8n Slack ボタン承認ワークフロー｜インタラクティブ返信で処理を分岐させる手順2026</title>
       <description>📝 n8n Slack ボタン承認ワークフロー｜インタラクティブ返信で処理を分岐させる手順2026
@@ -144,21 +163,6 @@ https://ai-jissen-lab.com/2026/05/22/ChatGPT-PythonコードをコピペOK初心
       <link>https://ai-jissen-lab.com/2026/05/22/ChatGPT-PythonコードをコピペOK初心者向けプロンプト集と頼み方のコツ/</link>
       <pubDate>Mon, 21 Dec 2026 12:30:02 +0900</pubDate>
       <guid isPermaLink="false">8f045cec8c08408497de8aa59b3c8bf1</guid>
-    </item>
-    <item>
-      <title>AI活用Tips</title>
-      <description>Excelの作業、まだ手動でやってますか？
-
-ChatGPTに「このデータを○○形式に変換して」と頼むだけで、マクロを書いてくれます
-
-・VLOOKUP地獄から解放
-・ピボットテーブルも一瞬
-・グラフ作成まで自動
-
-#Excel #ChatGPT #業務効率化</description>
-      <link>https://ai-jissen-lab.com</link>
-      <pubDate>Sun, 20 Dec 2026 20:30:02 +0900</pubDate>
-      <guid isPermaLink="false">9445f88091382327fe12cc6854e0853b</guid>
     </item>
   </channel>
 </rss>
