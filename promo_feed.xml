@@ -8,8 +8,24 @@ layout: null
     <link>https://ai-jissen-lab.com</link>
     <description>AI実践ラボの商品情報・おすすめ記事をお届けします</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 26 Dec 2026 12:30:02 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 20:30:02 +0900</lastBuildDate>
     <atom:link href="https://ai-jissen-lab.com/promo_feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>AI活用Tips</title>
+      <description>請求書作成、まだ手入力ですか？
+
+スプレッドシート×ChatGPT APIを連携すれば
+・項目入力→自動で文面生成
+・番号も自動採番
+・インボイス対応も漏れなし
+
+月末の憂鬱な作業が10分で終わります
+
+#業務自動化 #ChatGPT</description>
+      <link>https://ai-jissen-lab.com</link>
+      <pubDate>Sat, 26 Dec 2026 20:30:02 +0900</pubDate>
+      <guid isPermaLink="false">3ff1585c7595a7ffddfa7867f05b4b85</guid>
+    </item>
     <item>
       <title>AI副業スタートアップ完全チェックリスト</title>
       <description>会社員しながらAI副業を始めたいけど、何から手をつけていいかわからない…
@@ -152,23 +168,6 @@ https://aijissenlab.gumroad.com/l/irvscs
       <link>https://aijissenlab.gumroad.com/l/irvscs</link>
       <pubDate>Tue, 22 Dec 2026 12:30:02 +0900</pubDate>
       <guid isPermaLink="false">1cc22d27b687ff1f435efbeec27eb5d4</guid>
-    </item>
-    <item>
-      <title>AI活用Tips</title>
-      <description>【保存版】議事録が5分で終わるプロンプト
-
-これをコピペするだけ👇
-
-「以下の会議メモを①決定事項②ToDo（担当者・期限）③未解決の論点 に整理して。箇条書きで簡潔に」
-
-あとは会議メモを貼るだけ。手書きの殴り書きでもOKです
-
-保存して次の会議で使ってみてください
-
-#ChatGPT #業務効率化</description>
-      <link>https://ai-jissen-lab.com</link>
-      <pubDate>Mon, 21 Dec 2026 20:30:02 +0900</pubDate>
-      <guid isPermaLink="false">5709e4182094307bd1747ad2a6f5825a</guid>
     </item>
   </channel>
 </rss>
