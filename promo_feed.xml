@@ -8,8 +8,21 @@ layout: null
     <link>https://ai-jissen-lab.com</link>
     <description>AI実践ラボの商品情報・おすすめ記事をお届けします</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 26 Dec 2026 20:30:02 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 12:30:02 +0900</lastBuildDate>
     <atom:link href="https://ai-jissen-lab.com/promo_feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>ChatGPT vs Claude 比較｜用途別おすすめと選び方</title>
+      <description>📝 ChatGPT vs Claude 比較｜用途別おすすめと選び方
+
+ChatGPTとClaude AIを用途・無料枠・日本語品質・セキュリティの4軸で比較。どちらを使うべきか迷っているビジネスユーザーが今すぐ判断できる選び方を解
+
+https://ai-jissen-lab.com/2026/05/22/ChatGPT-vs-Claude-比較用途別おすすめと選び方/
+
+#AI #ChatGPT #Claude</description>
+      <link>https://ai-jissen-lab.com/2026/05/22/ChatGPT-vs-Claude-比較用途別おすすめと選び方/</link>
+      <pubDate>Sun, 27 Dec 2026 12:30:02 +0900</pubDate>
+      <guid isPermaLink="false">2f25d48e2200b2071976afd19c0643f5</guid>
+    </item>
     <item>
       <title>AI活用Tips</title>
       <description>請求書作成、まだ手入力ですか？
@@ -154,20 +167,6 @@ https://ai-jissen-lab.com/2026/05/26/Perplexity-AIでビジネスリサーチ競
       <link>https://ai-jissen-lab.com</link>
       <pubDate>Tue, 22 Dec 2026 20:30:02 +0900</pubDate>
       <guid isPermaLink="false">f9952afcc1bf7d06f2ee41eae38f47ae</guid>
-    </item>
-    <item>
-      <title>ChatGPT業務自動化 実践テンプレート集</title>
-      <description>ChatGPT APIをスプレッドシートから呼ぶ方法、知ってますか？
-
-=GPT(プロンプト) というカスタム関数を作れば、商品説明の一括生成も翻訳も一瞬です
-
-そのGASコード全文を教材に収録しました👇
-https://aijissenlab.gumroad.com/l/irvscs
-
-#GoogleAppsScript #ChatGPT</description>
-      <link>https://aijissenlab.gumroad.com/l/irvscs</link>
-      <pubDate>Tue, 22 Dec 2026 12:30:02 +0900</pubDate>
-      <guid isPermaLink="false">1cc22d27b687ff1f435efbeec27eb5d4</guid>
     </item>
   </channel>
 </rss>
