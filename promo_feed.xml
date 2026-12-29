@@ -8,8 +8,21 @@ layout: null
     <link>https://ai-jissen-lab.com</link>
     <description>AI実践ラボの商品情報・おすすめ記事をお届けします</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 28 Dec 2026 20:30:02 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 12:30:02 +0900</lastBuildDate>
     <atom:link href="https://ai-jissen-lab.com/promo_feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>ChatGPT API×スプレッドシート連携｜GAS初心者向け設定と自動化手順</title>
+      <description>📝 ChatGPT API×スプレッドシート連携｜GAS初心者向け設定と自動化手順
+
+GAS×ChatGPT APIでスプレッドシートを自動化する手順を解説。APIキーの安全な設定からエラー対策・コスト節約まで、初心者がつまずく落とし穴をコピペコ
+
+https://ai-jissen-lab.com/2026/05/22/ChatGPT-APIスプレッドシート連携GAS初心者向け設定と自動化手順/
+
+#AI #ChatGPT #業務自動化</description>
+      <link>https://ai-jissen-lab.com/2026/05/22/ChatGPT-APIスプレッドシート連携GAS初心者向け設定と自動化手順/</link>
+      <pubDate>Tue, 29 Dec 2026 12:30:02 +0900</pubDate>
+      <guid isPermaLink="false">f4bc2b2ae75d4cab2df60dad91ffb7fe</guid>
+    </item>
     <item>
       <title>AI活用Tips</title>
       <description>毎日AIを触って分かった、伸びる人の使い方
@@ -162,24 +175,6 @@ https://ai-jissen-lab.com/2026/06/12/n8n-Slack-ボタン承認ワークフロー
       <link>https://ai-jissen-lab.com</link>
       <pubDate>Thu, 24 Dec 2026 20:30:02 +0900</pubDate>
       <guid isPermaLink="false">ba32d643445ac1263cf3c60053c3bb29</guid>
-    </item>
-    <item>
-      <title>ChatGPT＆Claude AIプロンプト集50選</title>
-      <description>💡 ChatGPTを使っていて「もっと良い回答がほしい」と思ったことありませんか？
-
-プロが使う50のプロンプトテンプレートを公開中
-
-✅ 8カテゴリ完全網羅
-✅ コピペで即使用OK
-✅ ChatGPT / Claude / Gemini対応
-
-¥980で仕事が10倍速く
-https://aijissenlab.gumroad.com/l/yjcdam
-
-#AI活用 #ChatGPT #プロンプト</description>
-      <link>https://aijissenlab.gumroad.com/l/yjcdam</link>
-      <pubDate>Thu, 24 Dec 2026 12:30:02 +0900</pubDate>
-      <guid isPermaLink="false">2b55f91f9a106ee6fb69b6cf486b9636</guid>
     </item>
   </channel>
 </rss>
