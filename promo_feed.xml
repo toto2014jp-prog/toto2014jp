@@ -8,8 +8,25 @@ layout: null
     <link>https://ai-jissen-lab.com</link>
     <description>AI実践ラボの商品情報・おすすめ記事をお届けします</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 29 Dec 2026 12:30:02 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 20:30:02 +0900</lastBuildDate>
     <atom:link href="https://ai-jissen-lab.com/promo_feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>AI活用Tips</title>
+      <description>【保存推奨】ChatGPTを使う時の5つのコツ
+
+① 役割を与える（「あなたはプロの編集者です」）
+② 具体的な条件を指定する
+③ 出力形式を決める
+④ 段階的に聞く
+⑤ 「なぜ？」を追加する
+
+これだけで回答の質が劇的に変わります
+
+#ChatGPT #AI活用 #プロンプト</description>
+      <link>https://ai-jissen-lab.com</link>
+      <pubDate>Tue, 29 Dec 2026 20:30:02 +0900</pubDate>
+      <guid isPermaLink="false">d3a45aeafb5cc6c446ec40b46dd34a46</guid>
+    </item>
     <item>
       <title>ChatGPT API×スプレッドシート連携｜GAS初心者向け設定と自動化手順</title>
       <description>📝 ChatGPT API×スプレッドシート連携｜GAS初心者向け設定と自動化手順
@@ -157,24 +174,6 @@ https://ai-jissen-lab.com/2026/06/12/n8n-Slack-ボタン承認ワークフロー
       <link>https://ai-jissen-lab.com/2026/06/12/n8n-Slack-ボタン承認ワークフローインタラクティブ返信で処理を分岐させる手順2026/</link>
       <pubDate>Fri, 25 Dec 2026 12:30:02 +0900</pubDate>
       <guid isPermaLink="false">7c1c66aa85c4ab19dc75df134eb8f01e</guid>
-    </item>
-    <item>
-      <title>AI活用Tips</title>
-      <description>AIツール、結局どれ使えばいいの？という人へ
-
-用途別の正解👇
-・文章/要約 → Claude
-・検索/最新情報 → Perplexity
-・画像 → ChatGPT(DALL-E)
-・コード → Claude
-・資料作成 → Gamma
-
-全部無料枠あり。まず触るのが一番です
-
-#AI活用 #AIツール</description>
-      <link>https://ai-jissen-lab.com</link>
-      <pubDate>Thu, 24 Dec 2026 20:30:02 +0900</pubDate>
-      <guid isPermaLink="false">ba32d643445ac1263cf3c60053c3bb29</guid>
     </item>
   </channel>
 </rss>
