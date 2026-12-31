@@ -8,8 +8,20 @@ layout: null
     <link>https://ai-jissen-lab.com</link>
     <description>AI実践ラボの商品情報・おすすめ記事をお届けします</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 30 Dec 2026 20:30:02 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 12:30:03 +0900</lastBuildDate>
     <atom:link href="https://ai-jissen-lab.com/promo_feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Claude API Notion自動保存やり方｜API応答をDBに書き込む手順2026</title>
+      <description>🔍 Claude APIの応答をNotionデータベースに自動保存する実装手順を解説。2,000文字制限・Markdown変換・インテグレーション招待漏れなど詰まりポイントを先に潰しま
+
+詳しくはこちら👇
+https://ai-jissen-lab.com/2026/06/18/Claude-API-Notion自動保存やり方API応答をDBに書き込む手順2026/
+
+#Claude #業務自動化</description>
+      <link>https://ai-jissen-lab.com/2026/06/18/Claude-API-Notion自動保存やり方API応答をDBに書き込む手順2026/</link>
+      <pubDate>Thu, 31 Dec 2026 12:30:03 +0900</pubDate>
+      <guid isPermaLink="false">106058343907af73d5e5198aa660caae</guid>
+    </item>
     <item>
       <title>AI活用Tips</title>
       <description>Claude 4が発表されましたが、ChatGPTとどう使い分けてますか？
@@ -158,24 +170,6 @@ https://ai-jissen-lab.com/2026/05/22/ChatGPT-vs-Claude-比較用途別おすす�
       <link>https://ai-jissen-lab.com</link>
       <pubDate>Sat, 26 Dec 2026 20:30:02 +0900</pubDate>
       <guid isPermaLink="false">3ff1585c7595a7ffddfa7867f05b4b85</guid>
-    </item>
-    <item>
-      <title>AI副業スタートアップ完全チェックリスト</title>
-      <description>会社員しながらAI副業を始めたいけど、何から手をつけていいかわからない…
-
-7フェーズ・100項目超のチェックリストで迷わず進めます
-
-✅ マインドセットから収益化まで網羅
-✅ チェックボックスで進捗管理
-✅ おすすめツール早見表付き
-
-¥980
-https://aijissenlab.gumroad.com/l/tokndw
-
-#AI副業 #副業</description>
-      <link>https://aijissenlab.gumroad.com/l/tokndw</link>
-      <pubDate>Sat, 26 Dec 2026 12:30:02 +0900</pubDate>
-      <guid isPermaLink="false">59851a5dbfc6e3aa74b1ff5a0bc75725</guid>
     </item>
   </channel>
 </rss>
