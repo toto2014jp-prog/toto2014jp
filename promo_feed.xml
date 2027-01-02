@@ -8,8 +8,20 @@ layout: null
     <link>https://ai-jissen-lab.com</link>
     <description>AI実践ラボの商品情報・おすすめ記事をお届けします</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 01 Jan 2027 20:30:02 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 12:30:02 +0900</lastBuildDate>
     <atom:link href="https://ai-jissen-lab.com/promo_feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Claude API×Notion連携やり方｜AIライティング結果をDBに自動保存する手順</title>
+      <description>🔍 Claude APIで生成したライティング結果をNotionデータベースに自動保存する手順を解説。コード直書き・MCP・ノーコードの3アプローチを比較し、自分に合う方法をすぐ選べま
+
+詳しくはこちら👇
+https://ai-jissen-lab.com/2026/05/31/Claude-APINotion連携やり方AIライティング結果をDBに自動保存する手順/
+
+#Claude #業務自動化</description>
+      <link>https://ai-jissen-lab.com/2026/05/31/Claude-APINotion連携やり方AIライティング結果をDBに自動保存する手順/</link>
+      <pubDate>Sat, 02 Jan 2027 12:30:02 +0900</pubDate>
+      <guid isPermaLink="false">a1c1d9324c0f9cc1b3c117e60da0dac9</guid>
+    </item>
     <item>
       <title>AI活用Tips</title>
       <description>【知らないと損】無料で使えるAIツール5選
@@ -154,24 +166,6 @@ AIは“壁打ち相手”として使うと化けます
       <link>https://ai-jissen-lab.com</link>
       <pubDate>Mon, 28 Dec 2026 20:30:02 +0900</pubDate>
       <guid isPermaLink="false">2c44500576a6cfebec42813150eae786</guid>
-    </item>
-    <item>
-      <title>AIブログ運営 月1万円達成ステップガイド</title>
-      <description>AIを使ってブログで月1万円稼ぎたい方へ
-
-ジャンル選定→記事作成→SEO→収益化まで全8ステップを完全解説
-
-✅ すぐ使えるAIプロンプト8種収録
-✅ WordPress設定チェックリスト付き
-✅ 収益モデル例も掲載
-
-¥980で始められます
-https://aijissenlab.gumroad.com/l/zxrhbg
-
-#ブログ #AI活用 #副業</description>
-      <link>https://aijissenlab.gumroad.com/l/zxrhbg</link>
-      <pubDate>Mon, 28 Dec 2026 12:30:02 +0900</pubDate>
-      <guid isPermaLink="false">2dd6563e5b496cbaaa335136ef5f92b8</guid>
     </item>
   </channel>
 </rss>
